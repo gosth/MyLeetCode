@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="748" viewBox="0 0 1080 748" role="img" aria-labelledby="title desc"><title id="title">动态规划 + 贪心 + 二分：更小的结尾，更容易接长</title><desc id="desc">LC300 · 输入 [3, 5, 6, 2, 4]；tails[j] 是长度 j+1 的递增子序列的最小结尾</desc><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="8" height="748" rx="0" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
+<text x="38" y="28" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172A3A">动态规划 + 贪心 + 二分：更小的结尾，更容易接长</text>
+<text x="38" y="77" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">LC300 · 输入 [3, 5, 6, 2, 4]；tails[j] 是长度 j+1 的递增子序列的最小结尾</text>
+<text x="50" y="126" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">读入 x</text>
+<text x="280" y="126" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">长度 1</text>
+<text x="410" y="126" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">长度 2</text>
+<text x="540" y="126" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">长度 3</text>
+<text x="715" y="126" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">处理方式</text>
+<rect x="50" y="172" width="80" height="54" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="90.0" y="185" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">3</text>
+<line x1="151" y1="199" x2="244" y2="199" stroke="#CDD8E2" stroke-width="2" />
+<polygon points="244,199 233.0,194.0 233.0,204.0" fill="#CDD8E2"/>
+<rect x="270" y="172" width="102" height="54" rx="9" fill="#E5F5F0" stroke="#087E72" stroke-width="2"/>
+<text x="321.0" y="185" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">3</text>
+<text x="715" y="179" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#087E72">新增长度 1</text>
+<text x="715" y="208" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">长度增长</text>
+<rect x="50" y="254" width="80" height="54" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="90.0" y="267" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">5</text>
+<line x1="151" y1="281" x2="244" y2="281" stroke="#CDD8E2" stroke-width="2" />
+<polygon points="244,281 233.0,276.0 233.0,286.0" fill="#CDD8E2"/>
+<rect x="270" y="254" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="321.0" y="267" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">3</text>
+<rect x="400" y="254" width="102" height="54" rx="9" fill="#E5F5F0" stroke="#087E72" stroke-width="2"/>
+<text x="451.0" y="267" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">5</text>
+<text x="715" y="261" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#087E72">新增长度 2</text>
+<text x="715" y="290" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">长度增长</text>
+<rect x="50" y="336" width="80" height="54" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="90.0" y="349" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">6</text>
+<line x1="151" y1="363" x2="244" y2="363" stroke="#CDD8E2" stroke-width="2" />
+<polygon points="244,363 233.0,358.0 233.0,368.0" fill="#CDD8E2"/>
+<rect x="270" y="336" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="321.0" y="349" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">3</text>
+<rect x="400" y="336" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="451.0" y="349" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">5</text>
+<rect x="530" y="336" width="102" height="54" rx="9" fill="#E5F5F0" stroke="#087E72" stroke-width="2"/>
+<text x="581.0" y="349" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">6</text>
+<text x="715" y="343" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#087E72">新增长度 3</text>
+<text x="715" y="372" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">长度增长</text>
+<rect x="50" y="418" width="80" height="54" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="90.0" y="431" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">2</text>
+<line x1="151" y1="445" x2="244" y2="445" stroke="#CDD8E2" stroke-width="2" />
+<polygon points="244,445 233.0,440.0 233.0,450.0" fill="#CDD8E2"/>
+<rect x="270" y="418" width="102" height="54" rx="9" fill="#EAF1FF" stroke="#2563EB" stroke-width="2"/>
+<text x="321.0" y="431" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">2</text>
+<rect x="400" y="418" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="451.0" y="431" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">5</text>
+<rect x="530" y="418" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="581.0" y="431" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">6</text>
+<text x="715" y="425" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#2563EB">替换第一个 ≥ 2 的结尾</text>
+<text x="715" y="454" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">长度仍为 3，结尾更优</text>
+<rect x="50" y="500" width="80" height="54" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="90.0" y="513" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">4</text>
+<line x1="151" y1="527" x2="244" y2="527" stroke="#CDD8E2" stroke-width="2" />
+<polygon points="244,527 233.0,522.0 233.0,532.0" fill="#CDD8E2"/>
+<rect x="270" y="500" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="321.0" y="513" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">2</text>
+<rect x="400" y="500" width="102" height="54" rx="9" fill="#EAF1FF" stroke="#2563EB" stroke-width="2"/>
+<text x="451.0" y="513" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">4</text>
+<rect x="530" y="500" width="102" height="54" rx="9" fill="#F4F7FA" stroke="#F4F7FA" stroke-width="1"/>
+<text x="581.0" y="513" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">6</text>
+<text x="715" y="507" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#2563EB">替换第一个 ≥ 4 的结尾</text>
+<text x="715" y="536" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">长度仍为 3，结尾更优</text>
+<line x1="38" y1="596" x2="1042" y2="596" stroke="#CDD8E2" stroke-width="2" />
+<rect x="38" y="616" width="1004" height="98" rx="12" fill="#FFF3D9" stroke="#FFF3D9" stroke-width="1.5"/>
+<text x="58" y="633" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#AD6700">答案是 tails 的长度 3；一个实际最优子序列是 [3,5,6]。</text>
+<text x="58" y="671" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#172A3A">最终 tails = [2,4,6] 并非原数组的子序列：各格可以来自不同的方案。</text>
+</svg>

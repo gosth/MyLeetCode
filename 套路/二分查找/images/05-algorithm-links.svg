@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="647" viewBox="0 0 1080 647" role="img" aria-labelledby="title desc"><title id="title">把二分放回算法之间理解</title><desc id="desc">共同问题：怎样减少枚举？关键区别：省略哪些候选，依据是什么？</desc><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="8" height="647" rx="0" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
+<text x="38" y="28" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172A3A">把二分放回算法之间理解</text>
+<text x="38" y="77" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">共同问题：怎样减少枚举？关键区别：省略哪些候选，依据是什么？</text>
+<rect x="38" y="126" width="240" height="96" rx="12" fill="#EAF1FF" stroke="#EAF1FF" stroke-width="1.5"/>
+<text x="58" y="143" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#2563EB">回溯 / 分治</text>
+<text x="58" y="184" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">搜索不同分支</text>
+<line x1="291" y1="173" x2="335" y2="173" stroke="#2563EB" stroke-width="2" />
+<polygon points="335,173 324.0,168.0 324.0,178.0" fill="#2563EB"/>
+<rect x="349" y="126" width="691" height="96" rx="12" fill="#F7F9FC" stroke="#F7F9FC" stroke-width="1.5"/>
+<text x="370" y="143" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">二分用性质排除半边，只继续一侧</text>
+<text x="370" y="184" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">回溯可能走多条分支；快排通常两侧都处理</text>
+<rect x="38" y="246" width="240" height="96" rx="12" fill="#EAF1FF" stroke="#EAF1FF" stroke-width="1.5"/>
+<text x="58" y="263" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#2563EB">相向双指针</text>
+<text x="58" y="304" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">利用有序性排除候选</text>
+<line x1="291" y1="293" x2="335" y2="293" stroke="#2563EB" stroke-width="2" />
+<polygon points="335,293 324.0,288.0 324.0,298.0" fill="#2563EB"/>
+<rect x="349" y="246" width="691" height="96" rx="12" fill="#F7F9FC" stroke="#F7F9FC" stroke-width="1.5"/>
+<text x="370" y="263" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">两数之和：排除某个端点的所有配对</text>
+<text x="370" y="304" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">二分每次约减半；双指针每个端点只走一遍</text>
+<rect x="38" y="366" width="240" height="96" rx="12" fill="#EAF1FF" stroke="#EAF1FF" stroke-width="1.5"/>
+<text x="58" y="383" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#2563EB">贪心 / 模拟</text>
+<text x="58" y="424" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">回答 check(mid)</text>
+<line x1="291" y1="413" x2="335" y2="413" stroke="#2563EB" stroke-width="2" />
+<polygon points="335,413 324.0,408.0 324.0,418.0" fill="#2563EB"/>
+<rect x="349" y="366" width="691" height="96" rx="12" fill="#F7F9FC" stroke="#F7F9FC" stroke-width="1.5"/>
+<text x="370" y="383" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">LC1552：固定间距后，尽早放球</text>
+<text x="370" y="424" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">外层找最优值；内层证明这个值是否可行</text>
+<rect x="38" y="486" width="240" height="96" rx="12" fill="#EAF1FF" stroke="#EAF1FF" stroke-width="1.5"/>
+<text x="58" y="503" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#2563EB">动态规划</text>
+<text x="58" y="544" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">保存可复用的状态</text>
+<line x1="291" y1="533" x2="335" y2="533" stroke="#2563EB" stroke-width="2" />
+<polygon points="335,533 324.0,528.0 324.0,538.0" fill="#2563EB"/>
+<rect x="349" y="486" width="691" height="96" rx="12" fill="#F7F9FC" stroke="#F7F9FC" stroke-width="1.5"/>
+<text x="370" y="503" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172A3A">LC300：维护各长度的最小结尾 tails</text>
+<text x="370" y="544" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">贪心保留更小结尾；二分加速有序状态的查找</text>
+</svg>

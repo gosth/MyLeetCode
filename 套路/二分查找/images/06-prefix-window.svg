@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="760" viewBox="0 0 1080 760" role="img" aria-labelledby="title desc"><title id="title">前缀和二分 → 滑动窗口：复用不后退的边界</title><desc id="desc">LC209 · nums = [2, 3, 1, 2, 4, 3]，target = 7；所有元素均为正数</desc><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="8" height="760" rx="0" fill="#2563EB" stroke="#2563EB" stroke-width="1.5"/>
+<text x="38" y="28" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172A3A">前缀和二分 → 滑动窗口：复用不后退的边界</text>
+<text x="38" y="77" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="400" fill="#536878">LC209 · nums = [2, 3, 1, 2, 4, 3]，target = 7；所有元素均为正数</text>
+<text x="38" y="125" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#172A3A">① 固定 left = 2，找第一个 P[right] ≥ P[2] + 7 = 12</text>
+<text x="65" y="174" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">下标 j</text>
+<text x="65" y="214" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#172A3A">前缀和 P[j]</text>
+<text x="277" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">0</text>
+<rect x="238" y="205" width="78" height="55" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="277.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">0</text>
+<text x="386" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">1</text>
+<rect x="347" y="205" width="78" height="55" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="386.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">2</text>
+<text x="495" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">2</text>
+<rect x="456" y="205" width="78" height="55" rx="9" fill="#E7EDF2" stroke="#2563EB" stroke-width="2"/>
+<text x="495.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">5</text>
+<text x="495" y="273" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#2563EB">left = 2</text>
+<text x="604" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">3</text>
+<rect x="565" y="205" width="78" height="55" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="604.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">6</text>
+<text x="713" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">4</text>
+<rect x="674" y="205" width="78" height="55" rx="9" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1"/>
+<text x="713.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">8</text>
+<text x="822" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">5</text>
+<rect x="783" y="205" width="78" height="55" rx="9" fill="#E5F5F0" stroke="#087E72" stroke-width="2"/>
+<text x="822.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">12</text>
+<text x="822" y="273" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#087E72">right = 5</text>
+<text x="931" y="172" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">6</text>
+<rect x="892" y="205" width="78" height="55" rx="9" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1"/>
+<text x="931.0" y="218" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="600" fill="#172A3A">15</text>
+<text x="38" y="322" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="400" fill="#172A3A">子数组 [2,5) = [1,2,4]：和为 12 − 5 = 7，长度为 5 − 2 = 3。</text>
+<line x1="38" y1="367" x2="1042" y2="367" stroke="#CDD8E2" stroke-width="2" />
+<text x="38" y="390" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#172A3A">② 依次移动 left，所需的最小 right 从不后退</text>
+<text x="60" y="441" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172A3A">left</text>
+<text x="60" y="493" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172A3A">最小 right</text>
+<text x="360" y="441" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#172A3A">0</text>
+<rect x="322" y="482" width="76" height="47" rx="12" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1.5"/>
+<text x="360" y="493" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#087E72">4</text>
+<text x="476" y="441" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#172A3A">1</text>
+<rect x="438" y="482" width="76" height="47" rx="12" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1.5"/>
+<text x="476" y="493" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#087E72">5</text>
+<text x="592" y="441" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#172A3A">2</text>
+<rect x="554" y="482" width="76" height="47" rx="12" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1.5"/>
+<text x="592" y="493" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#087E72">5</text>
+<text x="708" y="441" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#172A3A">3</text>
+<rect x="670" y="482" width="76" height="47" rx="12" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1.5"/>
+<text x="708" y="493" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#087E72">6</text>
+<text x="824" y="441" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#172A3A">4</text>
+<rect x="786" y="482" width="76" height="47" rx="12" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1.5"/>
+<text x="824" y="493" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#087E72">6</text>
+<text x="940" y="441" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#172A3A">5</text>
+<rect x="902" y="482" width="76" height="47" rx="12" fill="#E7EDF2" stroke="#E7EDF2" stroke-width="1.5"/>
+<text x="940" y="493" dominant-baseline="text-before-edge" text-anchor="middle" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="23" font-weight="600" fill="#536878">无</text>
+<line x1="403" y1="506" x2="433" y2="506" stroke="#087E72" stroke-width="2" />
+<polygon points="433,506 422.0,501.0 422.0,511.0" fill="#087E72"/>
+<line x1="519" y1="506" x2="549" y2="506" stroke="#087E72" stroke-width="2" />
+<polygon points="549,506 538.0,501.0 538.0,511.0" fill="#087E72"/>
+<line x1="635" y1="506" x2="665" y2="506" stroke="#087E72" stroke-width="2" />
+<polygon points="665,506 654.0,501.0 654.0,511.0" fill="#087E72"/>
+<line x1="751" y1="506" x2="781" y2="506" stroke="#087E72" stroke-width="2" />
+<polygon points="781,506 770.0,501.0 770.0,511.0" fill="#087E72"/>
+<rect x="38" y="561" width="488" height="143" rx="12" fill="#EAF1FF" stroke="#EAF1FF" stroke-width="1.5"/>
+<text x="60" y="582" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#2563EB">每个 left 都重新二分</text>
+<text x="60" y="622" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#172A3A">前缀和有序，查阈值边界</text>
+<text x="60" y="658" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">时间 O(n log n) · 额外空间 O(n)</text>
+<rect x="548" y="561" width="494" height="143" rx="12" fill="#E5F5F0" stroke="#E5F5F0" stroke-width="1.5"/>
+<text x="570" y="582" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#087E72">延续上一次的 right</text>
+<text x="570" y="622" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="400" fill="#172A3A">两端只向右移动，直接维护窗口和</text>
+<text x="570" y="658" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">时间 O(n) · 额外空间 O(1)</text>
+<text x="38" y="721" dominant-baseline="text-before-edge" text-anchor="start" font-family="STHeiti, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="400" fill="#536878">正数保证前缀和递增，也保证收缩窗口时窗口和减小。</text>
+</svg>
